@@ -1,4 +1,4 @@
-# Project Title
+# The FFWF.ai AI Project
 
 FFWF.ai (Final project for the Building AI course)
 

@@ -30,7 +30,7 @@ In essence this is a labeling problem. We want to know if the e-mail is AI gener
 ## Challenges
 
 * In accordance with the European AI Act, human oversight will always be necessary in this case. And even if it weren't, specific human checkpoints, oversight and control would still have to be implemented in this process.
-* There's some uncertainty about the legality of this approach. Strictly speaking, public organisations don't have a very good legal framework to defend them against such legal busywork. In theory a judgment could be made that the request of the sender of the e-mail is unreasonable, but the modalities surrounding a judgment like that are badly defined and will likely lead to follow-up procedures that eat away valuable public resources too. In the end, a special administrative judge would have to decide if the approach is valid according to the existing legal framework.
+* There's some uncertainty about the legality of this approach. Strictly speaking, public organisations don't have a very good legal framework to defend them against such legal busywork. In theory a judgement could be made by the public organisation that the request is unreasonable, but the modalities surrounding a judgement like that are badly defined and will likely lead to follow-up procedures that eat away valuable public resources too. In the end, a special administrative judge would have to decide if the approach is valid according to the existing legal framework.
 * The system has to be conservative in sharing information with external parties, in accordance with GDPR. Some capable detection tool might exist, but if it's not GDPR-proof it would be basically useless for this project.
 
 

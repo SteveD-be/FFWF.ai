@@ -1,7 +1,3 @@
-<!-- This is the markdown template for the final project of the Building AI course, 
-created by Reaktor Innovations and University of Helsinki. 
-Copy the template, paste it to your GitHub README and edit! -->
-
 # Project Title
 
 FFWF.ai (Final project for the Building AI course)
@@ -17,67 +13,33 @@ FFWF stands for "Fight Fire with Fire". It's an AI project intended to streamlin
 The popularization of generative AI amongst the public has led to a significant rise in written communication in the public sector. Both the public and political representatives are using AI tools to pose questions, that legally have to be answered within a certain timespan by the public organisations that receive them. However, it has reached a point where it is actually impacting the ability to perform core tasks. This is partly due to more people asking questions because of the support they're getting by AI tools now. This is something that has to be solved on a legislative level however, and is beyond the scope of our tool. The other part of the problem however, is that these questions tend to be very verbose and riddled with subquestions that hardly add anything of actual value for whoever is asking them. They're automatically generated, without willful intent by the sender. But they eat up valuable public resources by analyzing these complicated questions and eventually answering them.
 
 
-Which problems does your idea solve? How common or frequent is this problem? What is your personal motivation? Why is this topic important or interesting?
-
-This is how you make a list, if you need one:
-* problem 1
-* problem 2
-* etc.
-
-
 ## How is it used?
 
-Describe the process of using the solution. In what kind situations is the solution needed (environment, time, etc.)? Who are the users, what kinds of needs should be taken into account?
+The process would mainly act as an agent that screens incoming e-mails in the public sector, or other similar written communication.
 
-Images will make your README look nice!
-Once you upload an image to your repository, you can link link to it like this (replace the URL with file path, if you've uploaded an image to Github.)
-![Cat](https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg)
-
-If you need to resize images, you have to use an HTML tag, like this:
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Sleeping_cat_on_her_back.jpg" width="300">
-
-This is how you create code examples:
-```
-def main():
-   countries = ['Denmark', 'Finland', 'Iceland', 'Norway', 'Sweden']
-   pop = [5615000, 5439000, 324000, 5080000, 9609000]   # not actually needed in this exercise...
-   fishers = [1891, 2652, 3800, 11611, 1757]
-
-   totPop = sum(pop)
-   totFish = sum(fishers)
-
-   # write your solution here
-
-   for i in range(len(countries)):
-      print("%s %.2f%%" % (countries[i], 100.0))    # current just prints 100%
-
-main()
-```
+If an e-mail is flagged as a question that has to be answered as a result of specific laws regarding transparancy in the public sector, it is put to a secondary test that determines if the question is mainly AI generated and if the question is so verbose that answering every single subquestion in it wouldn't add value for anyone concerned. If the e-mail is flagged on all accounts, the AI process will automatically alert the sender of the e-mail that their questions will be answered in an automatically AI-abbreviated form. The AI process will also automatically generate an executive summary style version of the verbose original question and send this version to whoever needs to follow up on it.
 
 
 ## Data sources and AI methods
-Where does your data come from? Do you collect it yourself or do you use data collected by someone else?
-If you need to use links, here's an example:
-[Twitter API](https://developer.twitter.com/en/docs)
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+Although dedicated AI-checkers exist, they're probably hard to directly and structurally implement them in business workflows. Finding or training a suitable data source will be part of the problem.
+
+In essence this is a labeling problem. We want to know if the e-mail is AI generated (a sign that not everything in it is the result of a conscious decision), excessively long and with too many redundancies to be valuable enough to process it exhaustively by a human collaborator.
+
 
 ## Challenges
 
-What does your project _not_ solve? Which limitations and ethical considerations should be taken into account when deploying a solution like this?
+* In accordance with the European AI Act, human oversight will always be necessary in this case. And even if it weren't, specific human checkpoints, oversight and control would still have to be implemented in this process.
+* There's some uncertainty about the legality of this approach. Strictly speaking, public organisations don't have a very good legal framework to defend them against such legal busywork. In theory a judgment could be made that the request of the sender of the e-mail is unreasonable, but the modalities surrounding a judgment like that are badly defined and will likely lead to follow-up procedures that eat away valuable public resources too. In the end, a special administrative judge would have to decide if the approach is valid according to the existing legal framework.
+* The system has to be conservative in sharing information with external parties, in accordance with GDPR. Some capable detection tool might exist, but if it's not GDPR-proof it would be basically useless for this project.
+
+
 
 ## What next?
 
-How could your project grow and become something even more? What kind of skills, what kind of assistance would you  need to move on? 
+At this stage, the most likely approach would be to investigate if something can be set up through out of-the-box capabilities of existing systems.
 
 
 ## Acknowledgments
 
-* list here the sources of inspiration 
-* do not use code, images, data etc. from others without permission
-* when you have permission to use other people's materials, always mention the original creator and the open source / Creative Commons licence they've used
-  <br>For example: [Sleeping Cat on Her Back by Umberto Salvagnin](https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg#filelinks) / [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
-* etc
+* Thanks to the Elements of AI Team for their cool introductory course and the push to think about it's practical usage.
